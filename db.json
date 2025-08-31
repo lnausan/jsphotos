@@ -1,0 +1,23 @@
+{
+  "photos": [
+    { "id": 101, "albumId": 1, "title": "Praia ao entardecer",  "thumbnailUrl": "https://picsum.photos/seed/a1/200/200",  "url": "https://picsum.photos/seed/a1/1200/800" },
+    { "id": 102, "albumId": 1, "title": "Montanhas nevadas",   "thumbnailUrl": "https://picsum.photos/seed/a2/200/200",  "url": "https://picsum.photos/seed/a2/1200/800" },
+    { "id": 103, "albumId": 1, "title": "Cidade à noite",      "thumbnailUrl": "https://picsum.photos/seed/a3/200/200",  "url": "https://picsum.photos/seed/a3/1200/800" },
+    { "id": 104, "albumId": 1, "title": "Trilha na floresta",  "thumbnailUrl": "https://picsum.photos/seed/a4/200/200",  "url": "https://picsum.photos/seed/a4/1200/800" },
+    { "id": 105, "albumId": 1, "title": "Estrada na serra",    "thumbnailUrl": "https://picsum.photos/seed/a5/200/200",  "url": "https://picsum.photos/seed/a5/1200/800" },
+    { "id": 106, "albumId": 1, "title": "Lago cristalino",     "thumbnailUrl": "https://picsum.photos/seed/a6/200/200",  "url": "https://picsum.photos/seed/a6/1200/800" },
+    { "id": 107, "albumId": 1, "title": "Falésias",            "thumbnailUrl": "https://picsum.photos/seed/a7/200/200",  "url": "https://picsum.photos/seed/a7/1200/800" },
+    { "id": 108, "albumId": 1, "title": "Campos de lavanda",   "thumbnailUrl": "https://picsum.photos/seed/a8/200/200",  "url": "https://picsum.photos/seed/a8/1200/800" },
+    { "id": 109, "albumId": 1, "title": "Praça ao amanhecer",  "thumbnailUrl": "https://picsum.photos/seed/a9/200/200",  "url": "https://picsum.photos/seed/a9/1200/800" },
+    { "id": 110, "albumId": 1, "title": "Deserto",             "thumbnailUrl": "https://picsum.photos/seed/a10/200/200", "url": "https://picsum.photos/seed/a10/1200/800" },
+    { "id": 111, "albumId": 1, "title": "Cachoeira",           "thumbnailUrl": "https://picsum.photos/seed/a11/200/200", "url": "https://picsum.photos/seed/a11/1200/800" },
+    { "id": 112, "albumId": 1, "title": "Costa rochosa",       "thumbnailUrl": "https://picsum.photos/seed/a12/200/200", "url": "https://picsum.photos/seed/a12/1200/800" },
+
+    { "id": 201, "albumId": 2, "title": "Pico nevado",         "thumbnailUrl": "https://picsum.photos/seed/b1/200/200",  "url": "https://picsum.photos/seed/b1/1200/800" },
+    { "id": 202, "albumId": 2, "title": "Jardim botânico",     "thumbnailUrl": "https://picsum.photos/seed/b2/200/200",  "url": "https://picsum.photos/seed/b2/1200/800" },
+    { "id": 203, "albumId": 2, "title": "Céu dramático",       "thumbnailUrl": "https://picsum.photos/seed/b3/200/200",  "url": "https://picsum.photos/seed/b3/1200/800" },
+    { "id": 204, "albumId": 2, "title": "Ponte antiga",        "thumbnailUrl": "https://picsum.photos/seed/b4/200/200",  "url": "https://picsum.photos/seed/b4/1200/800" },
+    { "id": 205, "albumId": 2, "title": "Praia deserta",       "thumbnailUrl": "https://picsum.photos/seed/b5/200/200",  "url": "https://picsum.photos/seed/b5/1200/800" },
+    { "id": 206, "albumId": 2, "title": "Vinhas ao pôr do sol","thumbnailUrl": "https://picsum.photos/seed/b6/200/200",  "url": "https://picsum.photos/seed/b6/1200/800" }
+  ]
+}
